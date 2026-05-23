@@ -1,0 +1,115 @@
+.jumbotronAbout {
+    background-image: radial-gradient(#ff8a00, #e52e71);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contactForm {
+    background: rgba(255, 255, 255, 0.8);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    height: 450px;
+    width: 400px;
+    
+}
+
+.contactForm h1 {
+    margin-bottom: 30px;
+    color: #e52e71;
+    font-family: "Inter", sans-serif;
+    font-weight: bold;
+    font-size: 40px;
+}
+
+.contactForm form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contactForm input,
+.contactForm textarea {
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    font-size: 16px;
+    background-color: #ffff;
+}
+
+.contactForm input.error,
+.contactForm textarea.error {
+    border: 1px solid red;
+}
+
+.contactForm input,
+.contactForm textarea:focus {
+    outline: none;
+
+
+}
+
+
+
+.sendButton {
+    background-color: #e52e71;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 20px;
+    font-family: "Inter", sans-serif;
+    font-weight: bold;
+}
+
+
+
+.sendButton:active {
+    transform: scale(0.95);
+}
+
+.sendButton:hover {
+    background-color: #ff8a00;
+}
+
+.thankYouMessage {
+    background: rgba(255, 255, 255, 0.8);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    height: 450px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.thankYouMessage h1 {
+    margin-bottom: 20px;
+    color: #e52e71;
+    font-family: "Inter", sans-serif;
+    font-weight: bold;
+    font-size: 35px;
+}
+
+.thankYouMessage p {
+    color: #333;
+    font-family: "Inter", sans-serif;
+    font-size: 22px;
+}
+
+.errorMessage {
+    color: red;
+    font-size: 14px;
+    margin-top: -10px;
+    margin-bottom: -10px;
+    align-self: flex-start;
+}
+

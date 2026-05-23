@@ -1,0 +1,103 @@
+.home {
+  display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+  width: 100%;
+  background-color: #B22222;
+
+}
+
+.navdiv {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.navdiv ul {
+  list-style-type: none;
+  display: flex;
+  gap: 80px;
+  justify-content: center;
+  align-items: center;
+}
+
+.navdiv ul li {
+  display: inline;
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+  font-family: "Inter", sans-serif;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.navdiv p {
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+  font-family: "Inter", sans-serif;
+}
+
+.navdiv ul li:hover {
+  color: #ccc;
+}
+
+.dropdown-container {
+ position: relative;
+    padding: 10px 0;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0px;
+    background: #a72929;
+    color: black;
+    min-width: 180px;
+    border-radius: 8px;
+    padding: 10px 0;
+    list-style: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    z-index: 100;
+   
+    gap: 0;
+    margin: 0;
+    align-items: stretch;
+
+}
+
+.dropdown-menu li {
+    padding: 10px;
+    transition: background 0.2s ease;
+    
+
+}
+
+.dropdown-menu li:hover {
+    opacity: 0.8;
+
+}
+
+
+.jumbotron {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 500px;
+  background-image: url('../../../Assets/Easter25.jpg');
+  background-size: cover;
+  background-position: 25% 35%;
+  background-repeat: no-repeat;
+
+}
+
+.jumbotron h1 {
+  color: #fff;
+  font-size: 48px;
+  font-weight: bold;
+  font-family: "Inter", sans-serif;
+  margin-bottom: 20px;
+}
